@@ -19,6 +19,18 @@ behind 8+ client products in production:
   moved infrastructure from virtual machines to Cloud Run.
 - Integrated payments with Stripe and Mercado Pago.
 
+## Featured projects
+
+| Project | What it is | Stack |
+| :--- | :--- | :--- |
+| [**cubit**](https://github.com/eynort/cubit) | Ready-to-use Minecraft bots (PvP, mining, AFK 24/7) with a web panel, A* pathfinding and local AI | Go, Ollama |
+| [**administrator**](https://github.com/eynort/administrator) | Admin panel boilerplate: JWT auth, roles & permissions, push notifications, dashboard | TypeScript, React, Node.js, MySQL |
+| [**saas-starter**](https://github.com/eynort/saas-starter) | SaaS starter with auth, Stripe subscriptions and transactional email | Next.js, Auth.js, Stripe, Postgres |
+| [**Starflix**](https://github.com/eynort/Starflix) · [demo](https://starflix-mu.vercel.app/) | Movies, TV series and actors from TMDB | React, MUI |
+| [**wheat**](https://github.com/eynort/wheat) · [play](https://zingy-souffle-ec4a7e.netlify.app/) | Cozy farming-to-factory browser game, built by an AI agent | Three.js, Vite |
+| [**go-todo-app**](https://github.com/eynort/go-todo-app) | Go REST API reference with clean layered architecture | Go, Gin, Docker |
+| [**CoursesLive**](https://github.com/eynort/CoursesLive) | MERN e-learning platform with courses, episodes and quizzes | MongoDB, Express, React, Node.js |
+
 **Stack:** TypeScript · JavaScript · React · Next.js · React Native · Expo ·
 Node.js · Express · Hono · tRPC · PostgreSQL · Redis · Drizzle ORM · Google
 Cloud (Cloud Run, Cloud SQL) · Cloudflare Workers · Docker · GitHub Actions ·
