@@ -1,27 +1,31 @@
 # Bryant Caballero
 
-Senior full stack developer. I build web and mobile products with
-TypeScript, React, React Native, and Node.js, and I put security where it
-can't be skipped: in the template and the pipeline, not in a review at the
-end.
+**Senior Full Stack Developer** · React.js, Node.js, TypeScript · Remote from
+Venezuela (GMT-4, U.S. Eastern hours) · English C1 · **Open to work**
 
-For 4+ years (2022 to 2026) I worked at Baleares Group, mostly inside JAD,
-the internal platform behind 8+ client products in production. I owned
-authentication and multi-tenant security there, and when the team went
-all-in on AI coding I wrote the rules AI-generated code has to follow and
-automated the ~34 checks, including a security risk assessment, that every
-change had to pass.
+I build and ship production web and mobile apps with React, Next.js, React
+Native, Node.js, and TypeScript on PostgreSQL and Google Cloud.
 
-On my own projects I keep the same habit: tests that fail if an endpoint
-works without login or lets one user reach another user's data, plus scans
-for vulnerable dependencies and accidentally committed keys before every push.
+From 2022 to 2026 I worked at Baleares Group on JAD, the internal platform
+behind 8+ client products in production:
 
-I like boring code: standards, predictable pipelines, releases nobody fears.
+- Owned authentication, role-based access control (RBAC), and multi-tenant
+  data isolation across the platform.
+- Built the CI/CD in GitHub Actions (Development, Staging, Production) with
+  quality gates: 400+ workflow runs and 190+ automated deployments.
+- Shipped generative AI features: a multi-provider LLM layer over OpenAI,
+  Anthropic Claude, and Google Gemini for tool-calling chat and AI agents.
+- Migrated 6 client legacy systems onto the platform in under a month and
+  moved infrastructure from virtual machines to Cloud Run.
+- Integrated payments with Stripe and Mercado Pago.
 
-- Portfolio: https://v0-personal-portfolio-website-pink-ten.vercel.app
-- LinkedIn: https://www.linkedin.com/in/bryantdev/
-- brayanmc.contacto@gmail.com
-- Venezuela (GMT-4) · English C1
+**Stack:** TypeScript · JavaScript · React · Next.js · React Native · Expo ·
+Node.js · Express · Hono · tRPC · PostgreSQL · Redis · Drizzle ORM · Google
+Cloud (Cloud Run, Cloud SQL) · Cloudflare Workers · Docker · GitHub Actions ·
+Vitest · Jest · Playwright · Stripe · OpenAI · Anthropic Claude
 
-Stack: TypeScript · React · Next.js · React Native · Expo · Node.js ·
-Express · Hono · tRPC · PostgreSQL · Google Cloud · Cloudflare Workers · Docker
+**Links:** [Portfolio](https://dev.criollolabs.com) ·
+[CV (PDF)](https://dev.criollolabs.com/Bryant_Caballero.pdf) ·
+[CV en español](https://dev.criollolabs.com/Bryant_Caballero_ES.pdf) ·
+[LinkedIn](https://www.linkedin.com/in/bryantdev/) ·
+brayanmc.contacto@gmail.com
