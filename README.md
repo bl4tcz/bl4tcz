@@ -1,6 +1,6 @@
 # Bryant Caballero
 
-**Senior Full Stack Developer** · React.js, Node.js, TypeScript · Remote from
+**Senior Full Stack Developer in Venezuela** · React.js, Node.js, TypeScript · Remote from
 Venezuela (GMT-4, U.S. Eastern hours) · English C1 · **Open to work**
 
 I build and ship production web and mobile apps with React, Next.js, React
